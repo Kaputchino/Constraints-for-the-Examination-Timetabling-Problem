@@ -1,0 +1,580 @@
+[
+  {
+    "id": 1,
+    "citation": "Al-Negheimish S, Alnuhait F, Albrahim H, et al. (2018), *An intelligent bio-inspired algorithm for the faculty scheduling problem*",
+    "title": "An intelligent bio-inspired algorithm for the faculty scheduling problem",
+    "locator": "10.14569/IJACSA.2018.090519",
+    "year": 2018
+  },
+  {
+    "id": 2,
+    "citation": "Al-Yakoob SM, Sherali HD, Al-Jazzaf M (2010), *A mixed-integer mathematical modeling approach to exam timetabling*",
+    "title": "A mixed-integer mathematical modeling approach to exam timetabling",
+    "locator": "10.1007/s10287-007-0066-8",
+    "year": 2010
+  },
+  {
+    "id": 3,
+    "citation": "Almaslami A, Alsaad M, Alqarne A (2023), *Exam scheduling conflict optimization*",
+    "title": "Exam scheduling conflict optimization",
+    "locator": "10.46254/NA8.20230322",
+    "year": 2023
+  },
+  {
+    "id": 4,
+    "citation": "Alzaqebah M, Abdullah S (2015), *Hybrid bee colony optimization for examination timetabling problems*",
+    "title": "Hybrid bee colony optimization for examination timetabling problems",
+    "locator": "10.1016/j.cor.2014.09.005",
+    "year": 2015
+  },
+  {
+    "id": 5,
+    "citation": "Arbaoui T, Boufflet JP, Moukrim A (2013), *An analysis framework for examination timetabling*",
+    "title": "An analysis framework for examination timetabling",
+    "locator": "10.1609/socs.v4i1.18291",
+    "year": 2013
+  },
+  {
+    "id": 6,
+    "citation": "Avella P, Boccia M, Mannino C, et al. (2025), *A cut-and-branch algorithm for the external candidates examination scheduling problem*",
+    "title": "A cut-and-branch algorithm for the external candidates examination scheduling problem",
+    "locator": "10.1007/s10951-024-00833-w",
+    "year": 2025
+  },
+  {
+    "id": 7,
+    "citation": "Awad RM, Chinneck JW (1998), *Proctor assignment at Carleton University*",
+    "title": "Proctor assignment at Carleton University",
+    "locator": "10.1287/inte.28.2.58",
+    "year": 1998
+  },
+  {
+    "id": 8,
+    "citation": "Ayob M, Abdullah S, Malik AA (2007), *A practical examination timetabling problem at the Universiti Kebangsaan Malaysia*",
+    "title": "A practical examination timetabling problem at the Universiti Kebangsaan Malaysia",
+    "locator": "IJCSNS 7(9), 198–204",
+    "year": 2007
+  },
+  {
+    "id": 9,
+    "citation": "Bayar MM, Uzun Bayar I (2020), *Conflict management in university examination timetabling problem: A case study of summer school mid-terms*",
+    "title": "Conflict management in university examination timetabling problem: A case study of summer school mid-terms",
+    "locator": "10.29015/cerem.870",
+    "year": 2020
+  },
+  {
+    "id": 10,
+    "citation": "Bergmann LK, Zurheide S (2014), *A linear mixed-integer model for realistic examination timetabling problems*",
+    "title": "A linear mixed-integer model for realistic examination timetabling problems",
+    "locator": "PATAT 2014",
+    "year": 2014
+  },
+  {
+    "id": 11,
+    "citation": "Boizumault P, Delon Y, Peridy L (1996), *Constraint logic programming for examination timetabling*",
+    "title": "Constraint logic programming for examination timetabling",
+    "locator": "10.1016/0743-1066(95)00100-X",
+    "year": 1996
+  },
+  {
+    "id": 12,
+    "citation": "Burke E, Elliman D, Ford P, et al. (1996), *Examination timetabling in British Universities: A survey*",
+    "title": "Examination timetabling in British Universities: A survey",
+    "locator": "10.1007/3-540-61794-9_52",
+    "year": 1996
+  },
+  {
+    "id": 13,
+    "citation": "Carter MW, Laporte G (1996), *Recent developments in practical examination timetabling*",
+    "title": "Recent developments in practical examination timetabling",
+    "locator": "10.1007/3-540-61794-9_49",
+    "year": 1996
+  },
+  {
+    "id": 14,
+    "citation": "Carter MW, Laporte G, Chinneck JW (1994), *A general examination scheduling system*",
+    "title": "A general examination scheduling system",
+    "locator": "10.1287/inte.24.3.109",
+    "year": 1994
+  },
+  {
+    "id": 15,
+    "citation": "Cataldo A, Ferrer JC, Miranda J, et al. (2017), *An integer programming approach to curriculum-based examination timetabling*",
+    "title": "An integer programming approach to curriculum-based examination timetabling",
+    "locator": "10.1007/s10479-016-2321-2",
+    "year": 2017
+  },
+  {
+    "id": 16,
+    "citation": "Çalık H, Wauters T, Vanden Berghe G (2024), *The exam location problem: Mathematical formulations and variants*",
+    "title": "The exam location problem: Mathematical formulations and variants",
+    "locator": "10.1016/j.cor.2023.106438",
+    "year": 2024
+  },
+  {
+    "id": 17,
+    "citation": "Chaplin C, Gai S, Gutekunst SC, et al. (2026), *Final exam scheduling at Bucknell University: A case study and open-source tool*",
+    "title": "Final exam scheduling at Bucknell University: A case study and open-source tool",
+    "locator": "10.1287/inte.2025.0262",
+    "year": 2026
+  },
+  {
+    "id": 18,
+    "citation": "Cowling P, Kendall G, Hussin NM (2002), *A survey and case study of practical examination timetabling problems*",
+    "title": "A survey and case study of practical examination timetabling problems",
+    "locator": "PATAT",
+    "year": 2002
+  },
+  {
+    "id": 19,
+    "citation": "Dammak A, Elloumi A, Kamoun H (2007), *An enterprise system component based on graph colouring for exam timetabling: A case study in a Tunisian university*",
+    "title": "An enterprise system component based on graph colouring for exam timetabling: A case study in a Tunisian university",
+    "locator": "10.1108/17506160710778095",
+    "year": 2007
+  },
+  {
+    "id": 20,
+    "citation": "David P (1998), *A constraint-based approach for examination timetabling using local repair techniques*",
+    "title": "A constraint-based approach for examination timetabling using local repair techniques",
+    "locator": "10.1007/BFb0055888",
+    "year": 1998
+  },
+  {
+    "id": 21,
+    "citation": "Demeester P, Bilgin B, De Causmaecker P, et al. (2012), *A hyperheuristic approach to examination timetabling problems: benchmarks and a new problem from practice*",
+    "title": "A hyperheuristic approach to examination timetabling problems: benchmarks and a new problem from practice",
+    "locator": "10.1007/s10951-011-0258-5",
+    "year": 2012
+  },
+  {
+    "id": 22,
+    "citation": "Di Gaspero L, Schaerf A (2001), *Tabu search techniques for examination timetabling*",
+    "title": "Tabu search techniques for examination timetabling",
+    "locator": "10.1007/3-540-44629-X_7",
+    "year": 2001
+  },
+  {
+    "id": 23,
+    "citation": "Dimopoulou M, Miliotis P (2001), *Implementation of a university course and examination timetabling system*",
+    "title": "Implementation of a university course and examination timetabling system",
+    "locator": "10.1016/S0377-2217(00)00052-7",
+    "year": 2001
+  },
+  {
+    "id": 24,
+    "citation": "Erdős S, Kovári B (2021), *A mixed-integer linear programming algorithm for final exam scheduling*",
+    "title": "A mixed-integer linear programming algorithm for final exam scheduling",
+    "locator": "PATAT 2020/2021",
+    "year": 2021
+  },
+  {
+    "id": 25,
+    "citation": "Ergül A (1996), *GA-based examination scheduling experience at Middle East Technical University*",
+    "title": "GA-based examination scheduling experience at Middle East Technical University",
+    "locator": "10.1007/3-540-61794-9_61",
+    "year": 1996
+  },
+  {
+    "id": 26,
+    "citation": "Genc B, O’Sullivan B (2020), *A Two-Phase Constraint Programming Model for Examination Timetabling at University College Cork*",
+    "title": "A Two-Phase Constraint Programming Model for Examination Timetabling at University College Cork",
+    "locator": "10.1007/978-3-030-58475-7_42",
+    "year": 2020
+  },
+  {
+    "id": 27,
+    "citation": "Ghaffar A, Din IU, Tariq A, et al. (2025), *Hybridization and artificial intelligence in optimizing university examination timetabling problem: A systematic review*",
+    "title": "Hybridization and artificial intelligence in optimizing university examination timetabling problem: A systematic review",
+    "locator": "10.1002/rev3.70071",
+    "year": 2025
+  },
+  {
+    "id": 28,
+    "citation": "Güler MG, Geçici E (2020), *A spreadsheet-based decision support system for examination timetabling*",
+    "title": "A spreadsheet-based decision support system for examination timetabling",
+    "locator": "10.3906/elk-1909-14",
+    "year": 2020
+  },
+  {
+    "id": 29,
+    "citation": "Güler MG, Geçici E, Köroğlu T, et al. (2021), *A web-based decision support system for examination timetabling*",
+    "title": "A web-based decision support system for examination timetabling",
+    "locator": "10.1016/j.eswa.2021.115363",
+    "year": 2021
+  },
+  {
+    "id": 30,
+    "citation": "Hare D, Hamilton S (2022), *Exam scheduling with hardship minimization*",
+    "title": "Exam scheduling with hardship minimization",
+    "locator": "PATAT 2022",
+    "year": 2022
+  },
+  {
+    "id": 31,
+    "citation": "Hosny MI (2013), *A heuristic algorithm for solving the faculty assignment problem*",
+    "title": "A heuristic algorithm for solving the faculty assignment problem",
+    "locator": "Journal of Communication and Computer 10:287–294",
+    "year": 2013
+  },
+  {
+    "id": 32,
+    "citation": "Kamisli Ozturk Z, Gundogan HS, Mumyakmaz E, et al. (2024), *Exam scheduling under pandemic conditions: A mathematical model and decision support system*",
+    "title": "Exam scheduling under pandemic conditions: A mathematical model and decision support system",
+    "locator": "10.1016/j.techfore.2024.123687",
+    "year": 2024
+  },
+  {
+    "id": 33,
+    "citation": "Kendall G, Hussin NM (2005), *A tabu search hyper-heuristic approach to the examination timetabling problem at the MARA university of technology*",
+    "title": "A tabu search hyper-heuristic approach to the examination timetabling problem at the MARA university of technology",
+    "locator": "10.1007/11593577_16",
+    "year": 2005
+  },
+  {
+    "id": 34,
+    "citation": "Kochaniková B, Rudová H (2013), *Student scheduling for bachelor state examination*",
+    "title": "Student scheduling for bachelor state examination",
+    "locator": "MISTA 2013",
+    "year": 2013
+  },
+  {
+    "id": 35,
+    "citation": "Komijan AR, Koupaei MN (2012), *A new binary model for university examination timetabling: a case study*",
+    "title": "A new binary model for university examination timetabling: a case study",
+    "locator": "10.1186/2251-712X-8-28",
+    "year": 2012
+  },
+  {
+    "id": 36,
+    "citation": "Lulu I, Alowais H, Turky A, et al. (2024), *Efficient Solution for Exam Timetabling Problem: A Case Study of the University of Sharjah*",
+    "title": "Efficient Solution for Exam Timetabling Problem: A Case Study of the University of Sharjah",
+    "locator": "10.1109/DeSE63988.2024.10911922",
+    "year": 2024
+  },
+  {
+    "id": 37,
+    "citation": "McCollum B (2007), *A perspective on bridging the gap between theory and practice in university timetabling*",
+    "title": "A perspective on bridging the gap between theory and practice in university timetabling",
+    "locator": "10.1007/978-3-540-77345-0_1",
+    "year": 2007
+  },
+  {
+    "id": 38,
+    "citation": "Mehta NK (1981), *The application of a graph coloring method to an examination scheduling problem*",
+    "title": "The application of a graph coloring method to an examination scheduling problem",
+    "locator": "10.1287/inte.11.5.57",
+    "year": 1981
+  },
+  {
+    "id": 39,
+    "citation": "Modirkhorasani A, Hoseinpour P (2024), *Decentralized exam timetabling: A solution for conducting exams during pandemics*",
+    "title": "Decentralized exam timetabling: A solution for conducting exams during pandemics",
+    "locator": "10.1016/j.seps.2024.101802",
+    "year": 2024
+  },
+  {
+    "id": 40,
+    "citation": "Mohmad Kahar MN, Kendall G (2014), *Universiti Malaysia Pahang examination timetabling problem: scheduling invigilators*",
+    "title": "Universiti Malaysia Pahang examination timetabling problem: scheduling invigilators",
+    "locator": "10.1057/jors.2012.6",
+    "year": 2014
+  },
+  {
+    "id": 41,
+    "citation": "Muklason A, Parkes AJ, Özcan E, et al. (2017), *Fairness in examination timetabling: Student preferences and extended formulations*",
+    "title": "Fairness in examination timetabling: Student preferences and extended formulations",
+    "locator": "10.1016/j.asoc.2017.01.026",
+    "year": 2017
+  },
+  {
+    "id": 42,
+    "citation": "Ogden J, Mtandabari T (1997), *Examination stress and changes in mood and health related behaviours*",
+    "title": "Examination stress and changes in mood and health related behaviours",
+    "locator": "10.1080/08870449708407406",
+    "year": 1997
+  },
+  {
+    "id": 43,
+    "citation": "OuYang Y, Chen Y (2010), *Research on automated timetabling algorithm for make-up examination and final clear examination*",
+    "title": "Research on automated timetabling algorithm for make-up examination and final clear examination",
+    "locator": "10.1109/ICCSE.2010.5593548",
+    "year": 2010
+  },
+  {
+    "id": 44,
+    "citation": "Qu R, Burke E, McCollum B, et al. (2006), *A survey of search methodologies and automated approaches for examination timetabling*",
+    "title": "A survey of search methodologies and automated approaches for examination timetabling",
+    "locator": "Journal of Scheduling",
+    "year": 2006
+  },
+  {
+    "id": 45,
+    "citation": "Rudová H, Barták R, Hanzálek J, et al. (2014), *Master state examination timetabling*",
+    "title": "Master state examination timetabling",
+    "locator": "PATAT 2014",
+    "year": 2014
+  },
+  {
+    "id": 46,
+    "citation": "Sienko D, Iii PA, Lu Y, et al. (2016), *An undergraduate uses OR to improve final exam schedules at her university*",
+    "title": "An undergraduate uses OR to improve final exam schedules at her university",
+    "locator": "10.21100/msor.v15i1.349",
+    "year": 2016
+  },
+  {
+    "id": 47,
+    "citation": "Siew ESK, Sze SN, Goh SL, et al. (2024), *A survey of solution methodologies for exam timetabling problems*",
+    "title": "A survey of solution methodologies for exam timetabling problems",
+    "locator": "10.1109/ACCESS.2024.3378054",
+    "year": 2024
+  },
+  {
+    "id": 48,
+    "citation": "Siew ESK, Sze SN, Goh SL, et al. (2025), *Multi-neighborhood local search with room split balancer for exam timetabling: A case study*",
+    "title": "Multi-neighborhood local search with room split balancer for exam timetabling: A case study",
+    "locator": "10.23939/mmc2025.01.144",
+    "year": 2025
+  },
+  {
+    "id": 49,
+    "citation": "Strichman O (2017), *Near-optimal course scheduling at the Technion*",
+    "title": "Near-optimal course scheduling at the Technion",
+    "locator": "10.1287/inte.2017.0920",
+    "year": 2017
+  },
+  {
+    "id": 50,
+    "citation": "Thompson J, Dowsland K (1995), *TISSUE wipes away exam time tears*",
+    "title": "TISSUE wipes away exam time tears",
+    "locator": "10.1057/ori.1995.23",
+    "year": 1995
+  },
+  {
+    "id": 51,
+    "citation": "Wang S, Bussieck M, Guignard M, et al. (2010), *Term-end exam scheduling at United States Military Academy/West Point*",
+    "title": "Term-end exam scheduling at United States Military Academy/West Point",
+    "locator": "10.1007/s10951-009-0153-5",
+    "year": 2010
+  },
+  {
+    "id": 52,
+    "citation": "Wong T, Côté P, Gely P (2002), *Final exam timetabling: a practical approach*",
+    "title": "Final exam timetabling: a practical approach",
+    "locator": "10.1109/CCECE.2002.1013031",
+    "year": 2002
+  },
+  {
+    "id": 53,
+    "citation": "Ye T, Jovine AS, van Osselaer W, et al. (2025), *Cornell University Uses Integer Programming to Optimize Final Exam Scheduling*",
+    "title": "Cornell University Uses Integer Programming to Optimize Final Exam Scheduling",
+    "locator": "10.1287/inte.2024.0165",
+    "year": 2025
+  },
+  {
+    "id": 54,
+    "citation": "Aizam et al. (2016), Universiti Malaysia Terengganu",
+    "title": "Aizam et al., Universiti Malaysia Terengganu",
+    "locator": "mjms.upm.edu.my/.../Nur Aidya Hanum Aizam-105-116.pdf",
+    "year": 2016
+  },
+  {
+    "id": 55,
+    "citation": "Arrêté français du 27 avril 2017",
+    "title": "Arrêté du 27 avril 2017",
+    "locator": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000034512937",
+    "year": 2017
+  },
+  {
+    "id": 56,
+    "citation": "Bassimir & Wanka, robust examination timetables",
+    "title": "Robust Examination Timetables",
+    "locator": "https://d-nb.info/1354394984/34",
+    "year": null
+  },
+  {
+    "id": 57,
+    "citation": "Bazari et al. (2023), Modeling and Solving the Problem of Scheduling University Exams",
+    "title": "Modeling and Solving the Problem of Scheduling University Exams",
+    "locator": "10.1007/s12597-023-00638-z",
+    "year": 2023
+  },
+  {
+    "id": 58,
+    "citation": "Bullnheimer (1998), An Examination Scheduling Model to Maximize Students’ Study Time",
+    "title": "An Examination Scheduling Model to Maximize Students’ Study Time",
+    "locator": "10.1007/BFb0055882",
+    "year": 1998
+  },
+  {
+    "id": 59,
+    "citation": "Carter, Laporte & Lee (1996), examination timetabling",
+    "title": "Examination Timetabling",
+    "locator": "10.1057/jors.1996.37",
+    "year": 1996
+  },
+  {
+    "id": 60,
+    "citation": "Pan, Feng & Guo (2005), Algorithmic Design for the Examination Arrangement System on a Large Scale for Universities",
+    "title": "Algorithmic Design for the Examination Arrangement System on a Large Scale for Universities",
+    "locator": "10.1007/s11741-005-0097-8",
+    "year": 2005
+  },
+  {
+    "id": 61,
+    "citation": "Cornell University, Proctored Rooms for Make-Up Exams",
+    "title": "Proctored Rooms for Make-Up Exams",
+    "locator": "https://www2.math.cornell.edu/m/ADMIN/Teaching/makeupexams.html",
+    "year": null
+  },
+  {
+    "id": 62,
+    "citation": "Charles Sturt University, Assessment Policy",
+    "title": "Assessment Policy",
+    "locator": "https://policy.csu.edu.au/document/view-current.php?id=514&version=6",
+    "year": null
+  },
+  {
+    "id": 63,
+    "citation": "Hanum, Romliyah & Bakhtiar (2015), Exam Invigilators Assignment Problem: A Goal Programming Approach",
+    "title": "Exam Invigilators Assignment Problem: A Goal Programming Approach",
+    "locator": "m-hikari.com/.../bakhtiarAMS57-60-2015.pdf",
+    "year": 2015
+  },
+  {
+    "id": 64,
+    "citation": "Hanafi et al., invigilator assignment, Universiti Pertahanan Nasional Malaysia",
+    "title": "Invigilator assignment",
+    "locator": "https://joiv.org/index.php/joiv/article/view/2196",
+    "year": null
+  },
+  {
+    "id": 65,
+    "citation": "Jamaluddin & Aizam (2017), Examination Timetabling Problem: A Case Study",
+    "title": "Examination Timetabling Problem: A Case Study",
+    "locator": "https://indjst.org/articles/examination-timetabling-problem-a-case-study",
+    "year": 2017
+  },
+  {
+    "id": 66,
+    "citation": "Komijan & Nouri Koupaei (2012)",
+    "title": "A new binary model for university examination timetabling: a case study",
+    "locator": "10.1186/2251-712X-8-28",
+    "year": 2012,
+    "duplicate_of": 35
+  },
+  {
+    "id": 67,
+    "citation": "Kamisli Ozturk et al. (2024)",
+    "title": "Exam scheduling under pandemic conditions: A mathematical model and decision support system",
+    "locator": "10.1016/j.techfore.2024.123687",
+    "year": 2024,
+    "duplicate_of": 32
+  },
+  {
+    "id": 68,
+    "citation": "Laisupannawong & Sumetthapiwat (2024), An Integer Linear Programming Model for the Examination Timetabling Problem",
+    "title": "An Integer Linear Programming Model for the Examination Timetabling Problem",
+    "locator": "10.1155/2024/6636563",
+    "year": 2024
+  },
+  {
+    "id": 69,
+    "citation": "Mokhtar et al. (2021), A Mathematical Programming Model for Exam-Invigilator Assignment Problem",
+    "title": "A Mathematical Programming Model for Exam-Invigilator Assignment Problem",
+    "locator": "akademisains.gov.my/.../a-mathematical-programming-model-for-exam-invigilator-assignment-problem",
+    "year": 2021
+  },
+  {
+    "id": 70,
+    "citation": "Muklason et al. (2017)",
+    "title": "Fairness in examination timetabling: Student preferences and extended formulations",
+    "locator": "10.1016/j.asoc.2017.01.026",
+    "year": 2017,
+    "duplicate_of": 41
+  },
+  {
+    "id": 71,
+    "citation": "Müller T. (2013), Real-life Examination Timetabling, MISTA 2013",
+    "title": "Real-life Examination Timetabling",
+    "locator": "https://www.unitime.org/papers/mista13.pdf",
+    "year": 2013
+  },
+  {
+    "id": 72,
+    "citation": "Summative OSCEs in Undergraduate Medical Education, Queen’s University Belfast",
+    "title": "Summative OSCEs in Undergraduate Medical Education",
+    "locator": "10.1111/j.1365-2923.2012.04300.x",
+    "year": 2012
+  },
+  {
+    "id": 73,
+    "citation": "OuYang Y, Li H (2009), automated examination arrangement",
+    "title": "Automated Examination Arrangement",
+    "locator": "IEEE 5073063",
+    "year": 2009
+  },
+  {
+    "id": 74,
+    "citation": "Pryde et al. (2005), Organising a Mock OSCE for the MRCPsych Part I Examination",
+    "title": "Organising a Mock OSCE for the MRCPsych Part I Examination",
+    "locator": "Cambridge Core",
+    "year": 2005
+  },
+  {
+    "id": 75,
+    "citation": "Şahin B. (2021), Bilkent University, Examination Timetabling Problem",
+    "title": "Examination Timetabling Problem",
+    "locator": "Bilkent repository bitstream",
+    "year": 2021
+  },
+  {
+    "id": 76,
+    "citation": "Stappert F. (2026), On the Examination Timetabling Problem at TH Nürnberg",
+    "title": "On the Examination Timetabling Problem at TH Nürnberg",
+    "locator": "opus4.kobv.de/.../docId/4690",
+    "year": 2026
+  },
+  {
+    "id": 77,
+    "citation": "University of Cape Town, Examinations Policy Manual",
+    "title": "Examinations Policy Manual",
+    "locator": "UCT PDF",
+    "year": null
+  },
+  {
+    "id": 78,
+    "citation": "Universiti Malaysia Sarawak, examination rules",
+    "title": "Examination rules",
+    "locator": "archived UNIMAS PDF",
+    "year": null
+  },
+  {
+    "id": 79,
+    "citation": "UniTime, Examination Timetabling / Distribution Preferences",
+    "title": "Examination Timetabling / Distribution Preferences",
+    "locator": "https://help.unitime.org/examination-timetabling",
+    "year": null
+  },
+  {
+    "id": 80,
+    "citation": "Ighil Guitoun & Mayouf, USTHB (2021–2022)",
+    "title": "Ighil Guitoun & Mayouf, USTHB project document",
+    "locator": "Scribd project document",
+    "year": 2022
+  },
+  {
+    "id": 81,
+    "citation": "Verplancke et al. (2026), (a)social Exam Invigilator Assignment Problem",
+    "title": "(a)social Exam Invigilator Assignment Problem",
+    "locator": "10.1007/s10951-025-00868-7",
+    "year": 2026
+  },
+  {
+    "id": 82,
+    "citation": "Wong, Côté & Gely (2002), Final exam timetabling: a practical approach",
+    "title": "Final exam timetabling: a practical approach",
+    "locator": "10.1109/CCECE.2002.1013031",
+    "year": 2002,
+    "duplicate_of": 52
+  }
+]
